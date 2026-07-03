@@ -261,3 +261,23 @@ Before going live:
 ## License
 
 Private commercial project. All rights reserved — 365 Fashion Africa.
+
+---
+
+## Repository & Deployment
+
+**GitHub Repository:** https://github.com/GoodnessFx/365-Fashion-for-Africa-
+
+**Deployment Status:** Ready for Vercel deployment
+
+The project has been successfully pushed to GitHub and is ready to be deployed to Vercel. To deploy:
+
+1. Visit [vercel.com/new](https://vercel.com/new)
+2. Import the repository: `https://github.com/GoodnessFx/365-Fashion-for-Africa-`
+3. Framework: **Vite**
+4. Build command: `pnpm build`
+5. Output directory: `dist`
+6. Add environment variables from `.env.example` in the Vercel dashboard
+7. Deploy
+
+The `vercel.json` configuration file handles SPA routing and security headers automatically.
