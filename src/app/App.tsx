@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-import { Search, Heart, ChevronDown, ChevronUp, X, Menu, ShoppingBag, ArrowRight } from "lucide-react";
-import ImageWithFallback from "@/app/components/figma/ImageWithFallback";
+import { Search, Heart, ChevronDown, ChevronUp, X, Menu, ArrowRight } from "lucide-react";
+import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import image1 from "@/imports/image-1.png";
 import image2 from "@/imports/image-2.png";
 import image3 from "@/imports/image-3.png";
