@@ -49,3 +49,4 @@ lerna-debug.log*
 # Cache
 .eslintcache
 .stylelintcache
+.vite-temp/
