@@ -1,0 +1,20 @@
+{
+  "name": "365 Fashion Africa",
+  "short_name": "365 Fashion",
+  "description": "Luxury African menswear house. Hand-finished senator wear, agbada, kaftans and bespoke tailoring from Lagos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14120F",
+  "theme_color": "#14120F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "lang": "en-NG",
+  "dir": "ltr"
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://365fashionafrica.com/sitemap.xml

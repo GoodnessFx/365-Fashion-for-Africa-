@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#14120F"/>
+  <!-- Subtle warm stone texture strips -->
+  <rect x="0" y="0" width="1200" height="2" fill="#D9CFC1" opacity="0.08"/>
+  <rect x="0" y="628" width="1200" height="2" fill="#D9CFC1" opacity="0.08"/>
+
+  <!-- Left beadwork motif -->
+  <g transform="translate(180, 315)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-24" y="-24" width="48" height="48" fill="#14120F" transform="rotate(45)"/>
+    <rect x="-12" y="-12" width="24" height="24" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-6" y="-6" width="12" height="12" fill="#14120F" transform="rotate(45)"/>
+  </g>
+  <g transform="translate(120, 315)" opacity="0.35">
+    <rect x="-16" y="-16" width="32" height="32" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-8" y="-8" width="16" height="16" fill="#14120F" transform="rotate(45)"/>
+  </g>
+  <g transform="translate(240, 315)" opacity="0.35">
+    <rect x="-16" y="-16" width="32" height="32" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-8" y="-8" width="16" height="16" fill="#14120F" transform="rotate(45)"/>
+  </g>
+
+  <!-- Right beadwork motif -->
+  <g transform="translate(1020, 315)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-24" y="-24" width="48" height="48" fill="#14120F" transform="rotate(45)"/>
+    <rect x="-12" y="-12" width="24" height="24" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-6" y="-6" width="12" height="12" fill="#14120F" transform="rotate(45)"/>
+  </g>
+  <g transform="translate(960, 315)" opacity="0.35">
+    <rect x="-16" y="-16" width="32" height="32" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-8" y="-8" width="16" height="16" fill="#14120F" transform="rotate(45)"/>
+  </g>
+  <g transform="translate(1080, 315)" opacity="0.35">
+    <rect x="-16" y="-16" width="32" height="32" fill="#B8935A" transform="rotate(45)"/>
+    <rect x="-8" y="-8" width="16" height="16" fill="#14120F" transform="rotate(45)"/>
+  </g>
+
+  <!-- Horizontal brass rule -->
+  <line x1="320" y1="240" x2="880" y2="240" stroke="#B8935A" stroke-width="0.75" opacity="0.5"/>
+  <line x1="320" y1="390" x2="880" y2="390" stroke="#B8935A" stroke-width="0.75" opacity="0.5"/>
+
+  <!-- 365 number — display serif -->
+  <text x="600" y="312" font-family="Georgia, serif" font-size="140" font-weight="600" fill="#B8935A" text-anchor="middle" dominant-baseline="middle" letter-spacing="-2">365</text>
+
+  <!-- FASHION AFRICA -->
+  <text x="600" y="368" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#F5F0E8" text-anchor="middle" letter-spacing="14">FASHION AFRICA</text>
+
+  <!-- LUXURY AFRICAN MENSWEAR -->
+  <text x="600" y="410" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#B8935A" text-anchor="middle" letter-spacing="8" opacity="0.8">LUXURY AFRICAN MENSWEAR</text>
+
+  <!-- Small beadwork row across middle as divider -->
+  <g opacity="0.3">
+    <rect x="594" y="252" width="12" height="12" fill="#B8935A" transform="rotate(45 600 258)"/>
+  </g>
+</svg>
